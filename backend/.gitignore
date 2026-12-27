@@ -1,0 +1,24 @@
+# Environment
+.env
+*.env
+
+# Firebase credentials - NEVER commit these!
+*-firebase-adminsdk-*.json
+firebase-service-account.json
+serviceAccountKey.json
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+env/
+.venv/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
